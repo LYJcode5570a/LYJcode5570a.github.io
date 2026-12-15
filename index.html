@@ -1,11 +1,208 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <title>我的个人网站</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="绿分家园——专注垃圾分类推广的公益非营利组织，提供分类知识、社区行动与志愿招募。">
+  <title>绿分家园 | 垃圾分类公益组织</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>你好，我是 你的名字</h1>
-  <p>这是我用 GitHub Pages 发布的第一个网站。</p>
+
+  <!-- ===== 顶部固定导航（CSS-Only：汉堡菜单 + 日间/夜间切换） ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-mark" aria-hidden="true">♻</span>
+        <span class="logo-text">绿分家园</span>
+      </a>
+
+      <!-- 主题开关：勾选 = 夜间 -->
+      <input type="checkbox" id="themeToggle" class="sr-only">
+      <label for="themeToggle" class="theme-switch">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-text">夜间</span>
+        <span class="theme-text-dark">日间</span>
+      </label>
+
+      <!-- 汉堡开关：勾选 = 展开导航 -->
+      <input type="checkbox" id="navToggle" class="sr-only">
+      <label for="navToggle" class="menu-btn" aria-label="打开或关闭导航菜单">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </label>
+
+      <nav class="nav" aria-label="主导航">
+        <ul class="nav-list">
+          <li><a href="#home">首页</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">服务项目</a></li>
+          <li><a href="#news">新闻动态</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Banner：CSS-Only 三张图淡入淡出 + 圆点导航 ===== -->
+    <section class="hero" id="home" aria-label="宣传横幅">
+      <div class="slider">
+        <input type="radio" name="banner" id="s1" class="sr-only">
+        <input type="radio" name="banner" id="s2" class="sr-only">
+        <input type="radio" name="banner" id="s3" class="sr-only">
+
+        <div class="slides">
+          <figure class="slide slide-1">
+            <img src="images/banner.jpg" alt="志愿者在社区向小朋友讲解四色垃圾桶的分类方法">
+            <figcaption class="slide-caption">
+              <h1 class="slide-title">科学分类回收</h1>
+              <p class="slide-desc">让每一件废弃物，都回到它该去的地方。</p>
+              <a class="btn btn-primary" href="#join">加入我们</a>
+            </figcaption>
+          </figure>
+
+          <figure class="slide slide-2">
+            <img src="images/card1.jpg" alt="社区垃圾分类亭内整齐摆放的四色垃圾桶">
+            <figcaption class="slide-caption">
+              <h2 class="slide-title">四色分类，一学就会</h2>
+              <p class="slide-desc">可回收物、厨余垃圾、有害垃圾、其他垃圾，四色投放不再犯愁。</p>
+              <a class="btn btn-primary" href="#services">查看分类指南</a>
+            </figcaption>
+          </figure>
+
+          <figure class="slide slide-3">
+            <img src="images/card2.jpg" alt="志愿者在小区垃圾桶旁引导居民正确投放垃圾">
+            <figcaption class="slide-caption">
+              <h2 class="slide-title">守桶一小时，社区更清爽</h2>
+              <p class="slide-desc">每周六上午，志愿者在社区投放点提供现场指导。</p>
+              <a class="btn btn-primary" href="#services">了解社区行动</a>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 圆点导航：label 绑定 radio，点击或键盘方向键即可切换 -->
+        <div class="dots" role="group" aria-label="横幅切换">
+          <label for="s1" class="dot dot-1"><span class="sr-only">第 1 张：科学分类回收</span></label>
+          <label for="s2" class="dot dot-2"><span class="sr-only">第 2 张：四色分类一学就会</span></label>
+          <label for="s3" class="dot dot-3"><span class="sr-only">第 3 张：守桶一小时</span></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 关于我们 ===== -->
+    <section class="section intro" id="about">
+      <div class="container">
+        <p class="eyebrow">关于我们</p>
+        <h2 class="section-title">用陪伴式的引导，把分类变成习惯</h2>
+        <p class="section-desc">
+          绿分家园是一家专注生活垃圾分类推广的公益非营利组织。我们相信，分类不是一次提醒，而是长期的习惯养成。
+          九年来，我们在 120 个社区开展驻点指导，培训志愿者 3200 余人次，让居民从"不会分"到"分得准"。
+        </p>
+
+        <ul class="stats">
+          <li><span class="stat-num">120</span><span class="stat-label">合作社区</span></li>
+          <li><span class="stat-num">3200+</span><span class="stat-label">培训志愿者</span></li>
+          <li><span class="stat-num">86%</span><span class="stat-label">分类准确率</span></li>
+          <li><span class="stat-num">9 年</span><span class="stat-label">持续服务</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 服务项目：四张图文卡片，4 → 2 → 1 列 ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">我们的服务</p>
+        <h2 class="section-title">四件事，把绿色落到生活里</h2>
+
+        <div class="cards">
+          <article class="card">
+            <img class="card-img" src="images/card1.jpg" alt="社区垃圾分类亭中的四色垃圾桶">
+            <div class="card-body">
+              <h3 class="card-title">分类知识指南</h3>
+              <p class="card-text">一张图看懂四色分类，常见易错物品逐条拆解，扫码即可带走。</p>
+              <a class="card-link" href="#services">查看指南 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/card2.jpg" alt="志愿者在小区指导居民分类投放">
+            <div class="card-body">
+              <h3 class="card-title">社区守桶行动</h3>
+              <p class="card-text">每周六 8:00—11:00 驻点引导，现场答疑，帮邻居分对每一袋。</p>
+              <a class="card-link" href="#services">行动安排 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/card3.jpg" alt="小小志愿者在社区分类宣传活动现场合影">
+            <div class="card-body">
+              <h3 class="card-title">校园与亲子课堂</h3>
+              <p class="card-text">带着分类游戏走进小学与社区，让孩子成为家里的小小监督员。</p>
+              <a class="card-link" href="#news">课程预约 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-img" src="images/card4.jpg" alt="社区居民参与旧物回收与分类宣传活动">
+            <div class="card-body">
+              <h3 class="card-title">旧物回收改造</h3>
+              <p class="card-text">旧衣、旧家电、废纸统一回收，改造成社区公共空间的家具与书架。</p>
+              <a class="card-link" href="#news">参与回收 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 新闻动态 ===== -->
+    <section class="section news" id="news">
+      <div class="container">
+        <p class="eyebrow">新闻动态</p>
+        <h2 class="section-title">最近在发生什么</h2>
+
+        <ul class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2026-12-06">12-06</time>
+            <span class="news-text">岳麓区 12 个社区同步启动"周末守桶"，新增志愿者 46 人。</span>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-11-22">11-22</time>
+            <span class="news-text">旧衣回收改造完成第一批社区书架，共 8 组落地社区活动室。</span>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2026-11-08">11-08</time>
+            <span class="news-text">《家庭分类 30 问》手册第三版发布，可在各社区服务点免费领取。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 联系我们：带波纹按钮 ===== -->
+    <section class="section join" id="contact">
+      <div class="container join-inner">
+        <div class="join-text">
+          <p class="eyebrow">志愿招募</p>
+          <h2 class="section-title">每周两小时，做社区的绿色搭档</h2>
+          <p class="section-desc">
+            不需要专业背景，我们会提供岗前培训和现场手册。你只需要愿意多问一句、多教一次。
+          </p>
+        </div>
+        <button class="btn btn-join" type="button">加入我们</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="site-footer" id="join">
+    <div class="container footer-inner">
+      <p class="footer-brand">绿分家园 · 垃圾分类公益促进中心</p>
+      <p class="footer-info">联系邮箱：hello@lvfen.org　|　服务时间：周一至周五 9:00—18:00</p>
+      <p class="footer-copy">© 2026 绿分家园　本页面为教学练习作品，数据为示例。</p>
+    </div>
+  </footer>
+
 </body>
 </html>
