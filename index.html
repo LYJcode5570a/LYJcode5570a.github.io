@@ -1,208 +1,523 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="绿分家园——专注垃圾分类推广的公益非营利组织，提供分类知识、社区行动与志愿招募。">
-  <title>绿分家园 | 垃圾分类公益组织</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2f7d4f">
+<title>前端练习作品集 · 七个页面合成一个网站</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ===== 顶部固定导航（CSS-Only：汉堡菜单 + 日间/夜间切换） ===== -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#home">
-        <span class="logo-mark" aria-hidden="true">♻</span>
-        <span class="logo-text">绿分家园</span>
-      </a>
+<!-- ===== 顶部导航 ===== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/home">
+      <span class="dot" aria-hidden="true"></span>
+      <span>前端练习作品集</span>
+    </a>
+    <nav class="header-nav">
+      <a class="back-link" id="backHome" href="#/home">← 返回首页</a>
+      <a class="nav-link" href="#/home">作品列表</a>
+      <span class="header-count">共 7 个作品</span>
+    </nav>
+  </div>
+</header>
 
-      <!-- 主题开关：勾选 = 夜间 -->
-      <input type="checkbox" id="themeToggle" class="sr-only">
-      <label for="themeToggle" class="theme-switch">
-        <span class="theme-icon" aria-hidden="true">◐</span>
-        <span class="theme-text">夜间</span>
-        <span class="theme-text-dark">日间</span>
-      </label>
+<main id="main">
 
-      <!-- 汉堡开关：勾选 = 展开导航 -->
-      <input type="checkbox" id="navToggle" class="sr-only">
-      <label for="navToggle" class="menu-btn" aria-label="打开或关闭导航菜单">
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-        <span class="menu-bar"></span>
-      </label>
+  <!-- ===== 首页 ===== -->
+  <section class="view" data-view="home" id="view-home">
+    <div class="wrap">
+      <div class="hero">
+        <span class="eyebrow">HTML + CSS 练习合集</span>
+        <h1>把七个练习页面，<br>合成<em>一个网站</em></h1>
+        <p>鼠标悬停特效、图片轮播、环保创意表单、垃圾分类知识、网页视频、自然乐章、侧边栏布局——每一份作业都保留原本的效果，通过超链接在首页进入，并且全面适配手机、平板与电脑屏幕。</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#works">浏览 7 个作品 →</a>
+          <a class="btn btn-ghost" href="#/hover">从第一个开始</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>7</b>个独立页面</div>
+          <div><b>响应式</b>手机 / 平板 / 电脑</div>
+          <div><b>单文件</b>HTML + CSS + 原生 JS</div>
+        </div>
+      </div>
 
-      <nav class="nav" aria-label="主导航">
-        <ul class="nav-list">
-          <li><a href="#home">首页</a></li>
-          <li><a href="#about">关于我们</a></li>
-          <li><a href="#services">服务项目</a></li>
-          <li><a href="#news">新闻动态</a></li>
-          <li><a href="#contact">联系我们</a></li>
-        </ul>
-      </nav>
+      <div class="section-head" id="works">
+        <div>
+          <h2>作品列表</h2>
+          <p>点击任意卡片即可进入对应的练习页面</p>
+        </div>
+      </div>
+
+      <div class="cards">
+        <a class="card" href="#/hover">
+          <div class="card-media"><span class="num">01</span><img alt="鼠标悬停特效封面" src="assets/cat.jpg"></div>
+          <div class="card-body">
+            <h3>鼠标悬停特效</h3>
+            <p>用 transform 实现缩放、平移、旋转、扭曲四种悬停动效，鼠标移上去就能看到变化。</p>
+            <div class="card-foot"><span class="tag">CSS 变换</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/carousel">
+          <div class="card-media"><span class="num">02</span><img alt="图片轮播封面" src="assets/banner1.jpg"></div>
+          <div class="card-body">
+            <h3>图片轮播</h3>
+            <p>三张 banner 每 4 秒自动淡入切换，图片自适应容器比例，每一张都可以点击跳转。</p>
+            <div class="card-foot"><span class="tag">CSS 动画</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/form">
+          <div class="card-media"><span class="num">03</span><img alt="环保创意表单封面" src="assets/form.jpg"></div>
+          <div class="card-body">
+            <h3>环保创意表单</h3>
+            <p>包含文本框、邮箱、手机号校验、日期、下拉选择、多选框与长文本的完整表单。</p>
+            <div class="card-foot"><span class="tag">表单交互</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/sorting">
+          <div class="card-media"><span class="num">04</span><img alt="垃圾分类知识封面" src="assets/icon.png"></div>
+          <div class="card-body">
+            <h3>垃圾分类知识</h3>
+            <p>弹性布局的图文列表，六个条目自动换行排布，窄屏下逐级变成两列、单列。</p>
+            <div class="card-foot"><span class="tag">弹性布局</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/video">
+          <div class="card-media"><span class="num">05</span><img alt="网页视频封面" src="assets/kite.jpg"></div>
+          <div class="card-body">
+            <h3>网页视频</h3>
+            <p>video 标签承载的短视频：自动播放、静音、循环，并配有封面图与文字说明。</p>
+            <div class="card-foot"><span class="tag">视频播放</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/audio">
+          <div class="card-media"><span class="num">06</span><img alt="自然乐章封面" src="assets/nature.jpg"></div>
+          <div class="card-body">
+            <h3>自然乐章</h3>
+            <p>audio 标签做的音频合集：鸟语、虫鸣、微风、秋语四段环境声，可独立播放。</p>
+            <div class="card-foot"><span class="tag">音频播放</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+
+        <a class="card" href="#/sidebar">
+          <div class="card-media"><span class="num">07</span><img alt="侧边栏布局封面" src="assets/banner3.jpg"></div>
+          <div class="card-body">
+            <h3>侧边栏布局</h3>
+            <p>左侧栏目导航 + 右侧正文的经典两栏结构，手机上导航自动变成横向滑动的标签条。</p>
+            <div class="card-foot"><span class="tag">页面布局</span><span class="go">查看 →</span></div>
+          </div>
+        </a>
+      </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <!-- ===== Banner：CSS-Only 三张图淡入淡出 + 圆点导航 ===== -->
-    <section class="hero" id="home" aria-label="宣传横幅">
-      <div class="slider">
-        <input type="radio" name="banner" id="s1" class="sr-only">
-        <input type="radio" name="banner" id="s2" class="sr-only">
-        <input type="radio" name="banner" id="s3" class="sr-only">
+  <!-- ===== 01 鼠标悬停特效 ===== -->
+  <section class="view" data-view="hover" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">01 · CSS 变换</span>
+        <h2>鼠标悬停特效</h2>
+        <p>把图片裁成圆形，再给每个卡片设置不同的 <code>transform</code>：鼠标放上去，图片会分别缩放、平移、旋转或扭曲。手机上没有鼠标，轻触卡片同样能看到效果。</p>
+      </div>
 
-        <div class="slides">
-          <figure class="slide slide-1">
-            <img src="images/banner.jpg" alt="志愿者在社区向小朋友讲解四色垃圾桶的分类方法">
-            <figcaption class="slide-caption">
-              <h1 class="slide-title">科学分类回收</h1>
-              <p class="slide-desc">让每一件废弃物，都回到它该去的地方。</p>
-              <a class="btn btn-primary" href="#join">加入我们</a>
-            </figcaption>
-          </figure>
-
-          <figure class="slide slide-2">
-            <img src="images/card1.jpg" alt="社区垃圾分类亭内整齐摆放的四色垃圾桶">
-            <figcaption class="slide-caption">
-              <h2 class="slide-title">四色分类，一学就会</h2>
-              <p class="slide-desc">可回收物、厨余垃圾、有害垃圾、其他垃圾，四色投放不再犯愁。</p>
-              <a class="btn btn-primary" href="#services">查看分类指南</a>
-            </figcaption>
-          </figure>
-
-          <figure class="slide slide-3">
-            <img src="images/card2.jpg" alt="志愿者在小区垃圾桶旁引导居民正确投放垃圾">
-            <figcaption class="slide-caption">
-              <h2 class="slide-title">守桶一小时，社区更清爽</h2>
-              <p class="slide-desc">每周六上午，志愿者在社区投放点提供现场指导。</p>
-              <a class="btn btn-primary" href="#services">了解社区行动</a>
-            </figcaption>
-          </figure>
+      <div class="panel">
+        <div class="panel-title">悬停试试看</div>
+        <div class="hover-grid">
+          <div class="hover-item">
+            <div class="pic"><img alt="猫咪头像" src="assets/cat.jpg"></div>
+            <p>缩放效果</p><small>scale(1.8)</small>
+          </div>
+          <div class="hover-item">
+            <div class="pic"><img alt="猫咪头像" src="assets/cat.jpg"></div>
+            <p>平移效果</p><small>translateX(80px)</small>
+          </div>
+          <div class="hover-item">
+            <div class="pic"><img alt="猫咪头像" src="assets/cat.jpg"></div>
+            <p>旋转效果</p><small>rotate(45deg)</small>
+          </div>
+          <div class="hover-item">
+            <div class="pic"><img alt="猫咪头像" src="assets/cat.jpg"></div>
+            <p>扭曲效果</p><small>skew(45deg)</small>
+          </div>
         </div>
-
-        <!-- 圆点导航：label 绑定 radio，点击或键盘方向键即可切换 -->
-        <div class="dots" role="group" aria-label="横幅切换">
-          <label for="s1" class="dot dot-1"><span class="sr-only">第 1 张：科学分类回收</span></label>
-          <label for="s2" class="dot dot-2"><span class="sr-only">第 2 张：四色分类一学就会</span></label>
-          <label for="s3" class="dot dot-3"><span class="sr-only">第 3 张：守桶一小时</span></label>
-        </div>
+        <p class="hint">原练习里的圆形头像图 <code>images/sp2.jpg</code> 换成了站点统一使用的示例图，动效写法完全保留。</p>
       </div>
-    </section>
 
-    <!-- ===== 关于我们 ===== -->
-    <section class="section intro" id="about">
-      <div class="container">
-        <p class="eyebrow">关于我们</p>
-        <h2 class="section-title">用陪伴式的引导，把分类变成习惯</h2>
-        <p class="section-desc">
-          绿分家园是一家专注生活垃圾分类推广的公益非营利组织。我们相信，分类不是一次提醒，而是长期的习惯养成。
-          九年来，我们在 120 个社区开展驻点指导，培训志愿者 3200 余人次，让居民从"不会分"到"分得准"。
-        </p>
-
-        <ul class="stats">
-          <li><span class="stat-num">120</span><span class="stat-label">合作社区</span></li>
-          <li><span class="stat-num">3200+</span><span class="stat-label">培训志愿者</span></li>
-          <li><span class="stat-num">86%</span><span class="stat-label">分类准确率</span></li>
-          <li><span class="stat-num">9 年</span><span class="stat-label">持续服务</span></li>
-        </ul>
+      <div class="page-nav">
+        <a href="#/home">← 返回作品集</a>
+        <a href="#/carousel">下一个：图片轮播 →</a>
       </div>
-    </section>
-
-    <!-- ===== 服务项目：四张图文卡片，4 → 2 → 1 列 ===== -->
-    <section class="section" id="services">
-      <div class="container">
-        <p class="eyebrow">我们的服务</p>
-        <h2 class="section-title">四件事，把绿色落到生活里</h2>
-
-        <div class="cards">
-          <article class="card">
-            <img class="card-img" src="images/card1.jpg" alt="社区垃圾分类亭中的四色垃圾桶">
-            <div class="card-body">
-              <h3 class="card-title">分类知识指南</h3>
-              <p class="card-text">一张图看懂四色分类，常见易错物品逐条拆解，扫码即可带走。</p>
-              <a class="card-link" href="#services">查看指南 <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="card-img" src="images/card2.jpg" alt="志愿者在小区指导居民分类投放">
-            <div class="card-body">
-              <h3 class="card-title">社区守桶行动</h3>
-              <p class="card-text">每周六 8:00—11:00 驻点引导，现场答疑，帮邻居分对每一袋。</p>
-              <a class="card-link" href="#services">行动安排 <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="card-img" src="images/card3.jpg" alt="小小志愿者在社区分类宣传活动现场合影">
-            <div class="card-body">
-              <h3 class="card-title">校园与亲子课堂</h3>
-              <p class="card-text">带着分类游戏走进小学与社区，让孩子成为家里的小小监督员。</p>
-              <a class="card-link" href="#news">课程预约 <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="card-img" src="images/card4.jpg" alt="社区居民参与旧物回收与分类宣传活动">
-            <div class="card-body">
-              <h3 class="card-title">旧物回收改造</h3>
-              <p class="card-text">旧衣、旧家电、废纸统一回收，改造成社区公共空间的家具与书架。</p>
-              <a class="card-link" href="#news">参与回收 <span aria-hidden="true">→</span></a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 新闻动态 ===== -->
-    <section class="section news" id="news">
-      <div class="container">
-        <p class="eyebrow">新闻动态</p>
-        <h2 class="section-title">最近在发生什么</h2>
-
-        <ul class="news-list">
-          <li class="news-item">
-            <time class="news-date" datetime="2026-12-06">12-06</time>
-            <span class="news-text">岳麓区 12 个社区同步启动"周末守桶"，新增志愿者 46 人。</span>
-          </li>
-          <li class="news-item">
-            <time class="news-date" datetime="2026-11-22">11-22</time>
-            <span class="news-text">旧衣回收改造完成第一批社区书架，共 8 组落地社区活动室。</span>
-          </li>
-          <li class="news-item">
-            <time class="news-date" datetime="2026-11-08">11-08</time>
-            <span class="news-text">《家庭分类 30 问》手册第三版发布，可在各社区服务点免费领取。</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ===== 联系我们：带波纹按钮 ===== -->
-    <section class="section join" id="contact">
-      <div class="container join-inner">
-        <div class="join-text">
-          <p class="eyebrow">志愿招募</p>
-          <h2 class="section-title">每周两小时，做社区的绿色搭档</h2>
-          <p class="section-desc">
-            不需要专业背景，我们会提供岗前培训和现场手册。你只需要愿意多问一句、多教一次。
-          </p>
-        </div>
-        <button class="btn btn-join" type="button">加入我们</button>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== 页脚 ===== -->
-  <footer class="site-footer" id="join">
-    <div class="container footer-inner">
-      <p class="footer-brand">绿分家园 · 垃圾分类公益促进中心</p>
-      <p class="footer-info">联系邮箱：hello@lvfen.org　|　服务时间：周一至周五 9:00—18:00</p>
-      <p class="footer-copy">© 2026 绿分家园　本页面为教学练习作品，数据为示例。</p>
     </div>
-  </footer>
+  </section>
 
+  <!-- ===== 02 图片轮播 ===== -->
+  <section class="view" data-view="carousel" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">02 · CSS 动画</span>
+        <h2>图片轮播</h2>
+        <p>三张 banner 叠在同一个容器里，靠 <code>opacity</code> 与 <code>visibility</code> 做淡入淡出，几行脚本每 4 秒切换一次，每张图都可以点击跳转。</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">自动轮播 · 每 4 秒切换一张</div>
+        <div class="carousel" id="banner">
+          <div class="slide s1 on">
+            <a href="#/sorting">
+              <img alt="绿色生活 从我做起" src="assets/banner1.jpg">
+              <span class="slide-cap">绿色生活，从我做起 · 点击查看垃圾分类</span>
+            </a>
+          </div>
+          <div class="slide s2">
+            <a href="#/form">
+              <img alt="绿色出行 让世界更美好" src="assets/banner2.jpg">
+              <span class="slide-cap">绿色出行，让世界更美好 · 点击加入环保行动</span>
+            </a>
+          </div>
+          <div class="slide s3">
+            <a href="#/sidebar">
+              <img alt="循环资源 共建绿色未来" src="assets/banner3.jpg">
+              <span class="slide-cap">循环资源，共建绿色未来 · 点击了解分类意义</span>
+            </a>
+          </div>
+        </div>
+        <div class="carousel-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <p class="hint">轮播区域用 <code>aspect-ratio</code> 固定比例，图片 <code>object-fit: cover</code>，所以从手机竖屏到电脑宽屏都不会被压扁或留白。</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="#/hover">← 上一个：鼠标悬停特效</a>
+        <a href="#/form">下一个：环保创意表单 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 03 环保创意表单 ===== -->
+  <section class="view" data-view="form" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">03 · 表单交互</span>
+        <h2>环保创意表单</h2>
+        <p>把课堂上练习的表单元素都放进来：姓名、邮箱、手机号、日期、地区下拉、多选兴趣标签和一段不少于 20 字的建议，并保留原有的原生校验规则。</p>
+      </div>
+
+      <div class="form-card">
+        <div class="form-title">
+          <h3>加入我们的环保行动</h3>
+          <p>每一个小小的改动，都能为地球带来大大的不同</p>
+        </div>
+        <div class="form-body">
+          <form id="ecoForm" novalidate>
+            <div class="field">
+              <label for="name">姓名 <span class="req">*</span></label>
+              <input type="text" id="name" name="name" required minlength="2" maxlength="20" placeholder="请输入您的姓名（2–20 字）">
+            </div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="email">邮箱 <span class="req">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="example@domain.com">
+              </div>
+              <div class="field">
+                <label for="phone">手机号</label>
+                <input type="tel" id="phone" name="phone" inputmode="numeric" pattern="[0-9]{11}" placeholder="请输入 11 位手机号码">
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="field">
+                <label for="birthdate">出生日期</label>
+                <input type="date" id="birthdate" name="birthdate">
+              </div>
+              <div class="field">
+                <label for="location">所在地区 <span class="req">*</span></label>
+                <select id="location" name="location" required>
+                  <option value="">请选择您所在地区</option>
+                  <option value="beijing">北京</option>
+                  <option value="shanghai">上海</option>
+                  <option value="guangzhou">广州</option>
+                  <option value="shenzhen">深圳</option>
+                  <option value="changsha">长沙</option>
+                  <option value="other">其他地区</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>您感兴趣的环保领域（可多选）<span class="req">*</span></label>
+              <div class="checks" id="interestGroup">
+                <label class="check"><input type="checkbox" name="interest" value="recycling" required>垃圾分类与回收</label>
+                <label class="check"><input type="checkbox" name="interest" value="energy">节能减排</label>
+                <label class="check"><input type="checkbox" name="interest" value="water">水资源保护</label>
+                <label class="check"><input type="checkbox" name="interest" value="tree">植树造林</label>
+                <label class="check"><input type="checkbox" name="interest" value="education">环保教育</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="suggestions">您的环保建议及想法 <span class="req">*</span></label>
+              <textarea id="suggestions" name="suggestions" required minlength="20" maxlength="500" placeholder="请提出您的环保建议及想法（20~500 字）"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">提交倡议</button>
+            <div class="form-msg" id="formMsg" role="status"></div>
+          </form>
+        </div>
+      </div>
+      <p class="hint" style="max-width:760px;margin-left:auto;margin-right:auto">这是纯前端演示，点击提交只做校验与提示，资料不会真的发送到服务器。</p>
+
+      <div class="page-nav">
+        <a href="#/carousel">← 上一个：图片轮播</a>
+        <a href="#/sorting">下一个：垃圾分类知识 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 垃圾分类知识 ===== -->
+  <section class="view" data-view="sorting" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">04 · 弹性布局</span>
+        <h2>垃圾分类知识</h2>
+        <p>经典的图文列表：图标加两行说明文字，用 <code>flex-wrap</code> 让六个条目自动换行，屏幕变窄时从三列折成两列、再折成单列。</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">六个科普条目</div>
+        <div class="kp-grid">
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>智能垃圾分类</b>环保新时代的重要趋势</p>
+          </a>
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>七彩的夏日</b>未成年人垃圾分类体验活动</p>
+          </a>
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>垃圾分类的关键一步</b>为可再生资源回收不可或缺</p>
+          </a>
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>再生资源回收的意义</b>年节省钢铁原材料超亿吨</p>
+          </a>
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>四色垃圾桶</b>可回收物、有害垃圾、厨余、其他</p>
+          </a>
+          <a class="kp-item" href="#/sorting">
+            <img alt="" src="assets/icon.png">
+            <p><b>从我做起</b>每天一次正确的投放就是参与</p>
+          </a>
+        </div>
+        <p class="hint">原页面用的是固定高度 400px 的 <code>ul</code>，条目一多就会溢出；这里改成自适应网格，条目再多也不会挤在一起。</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="#/form">← 上一个：环保创意表单</a>
+        <a href="#/video">下一个：网页视频 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 05 网页视频 ===== -->
+  <section class="view" data-view="video" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">05 · 视频播放</span>
+        <h2>网页视频</h2>
+        <p>用 <code>video</code> 标签插入一段短视频，设置自动播放、静音、循环，并加上封面图和说明文字，手机端也不会超出屏幕宽度。</p>
+      </div>
+
+      <div class="video-card">
+        <video poster="assets/kite.jpg" autoplay muted loop playsinline controls preload="metadata">
+          <source src="assets/kite.mp4" type="video/mp4">
+          您的浏览器不支持视频播放，请升级浏览器。
+        </video>
+        <div class="video-text">
+          <h3>美好生活</h3>
+          <p>风掠过野花丛，把雏菊香气和孩子的欢叫卷上晴空，树荫下外婆悄悄把面包屑喂给偷瞄的麻雀。时光在草尖慢下来，此刻的温柔，是湖水里映出的每一张笑脸。</p>
+        </div>
+      </div>
+      <p class="hint">原页面的 <code>media/风筝.MP4</code> 与封面 <code>media/风筝.jpg</code> 用同主题示例素材代替；视频容器改成 16:9 自适应，播放按钮和进度条由浏览器原生提供。</p>
+
+      <div class="page-nav">
+        <a href="#/sorting">← 上一个：垃圾分类知识</a>
+        <a href="#/audio">下一个：自然乐章 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 06 自然乐章 ===== -->
+  <section class="view" data-view="audio" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">06 · 音频播放</span>
+        <h2>自然乐章</h2>
+        <p>用 <code>audio</code> 标签放四段环境声，每段都有独立的播放控件，控件宽度跟着卡片走，手机竖屏也放得下。</p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">四段环境声</div>
+        <div class="audio-list">
+          <div class="audio-item">
+            <div class="audio-icon" aria-hidden="true">🐦</div>
+            <div class="audio-meta"><b>鸟语</b><span>清晨林间的鸟鸣</span></div>
+            <audio controls preload="metadata" src="assets/bird.wav"></audio>
+          </div>
+          <div class="audio-item">
+            <div class="audio-icon" aria-hidden="true">🦗</div>
+            <div class="audio-meta"><b>虫鸣</b><span>夏夜草间的虫声</span></div>
+            <audio controls preload="metadata" src="assets/insect.wav"></audio>
+          </div>
+          <div class="audio-item">
+            <div class="audio-icon" aria-hidden="true">🍃</div>
+            <div class="audio-meta"><b>微风</b><span>掠过耳边的风声</span></div>
+            <audio controls preload="metadata" src="assets/wind.wav"></audio>
+          </div>
+          <div class="audio-item">
+            <div class="audio-icon" aria-hidden="true">🍂</div>
+            <div class="audio-meta"><b>秋语</b><span>落叶与秋风的对话</span></div>
+            <audio controls preload="metadata">
+              <source src="assets/autumn.wav" type="audio/wav">
+              您的浏览器不支持音频播放。
+            </audio>
+          </div>
+        </div>
+        <p class="hint">原页面四段都用同一个 <code>media/song1.mp3</code>，这里换成四段不同的示例音效；最后一首保留了 <code>&lt;source&gt;</code> 多格式写法，方便再补一个 MP3 备用源。</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="#/video">← 上一个：网页视频</a>
+        <a href="#/sidebar">下一个：侧边栏布局 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 07 侧边栏布局 ===== -->
+  <section class="view" data-view="sidebar" hidden>
+    <div class="wrap">
+      <div class="page-head">
+        <span class="tag">07 · 页面布局</span>
+        <h2>侧边栏布局</h2>
+        <p>左边是栏目导航，右边是正文内容的两栏结构。宽屏时并排放置，平板和手机上侧边栏会收成一行可以横向滑动的标签，正文照常阅读。</p>
+      </div>
+
+      <div class="doc">
+        <nav class="doc-nav">
+          <a href="#/sidebar">发展情况</a>
+          <a href="#/sidebar">产生情况</a>
+          <a href="#/sidebar">分类原则</a>
+          <a href="#/sidebar" class="cur">分类意义</a>
+          <a href="#/sidebar">垃圾种类</a>
+          <a href="#/sidebar">主要问题</a>
+          <a href="#/sidebar">解决方法</a>
+        </nav>
+        <div class="doc-main">
+          <h3>分类意义</h3>
+          <div class="rule"></div>
+          <p>垃圾分类是垃圾终端处理设施运转的基础，实施生活垃圾分类，可以有效改善城乡环境，促进资源回收利用。应在生活垃圾科学合理分类的基础上，对应开展生活垃圾分类配套体系建设，形成从投放、收集、运输到处理的完整链条。</p>
+          <p>把可回收物单独分出来，纸张、塑料、金属就能重新回到生产线；把有害垃圾单独收走，电池、灯管里的重金属就不会渗进土壤和地下水；厨余垃圾经过处理可以变成肥料和沼气。分类越细，后端处理越省力，真正被资源化利用的部分也越多。</p>
+          <div class="doc-tags">
+            <span>改善城乡环境</span><span>促进资源回收</span><span>降低处理成本</span><span>减少二次污染</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <a href="#/audio">← 上一个：自然乐章</a>
+        <a href="#/home">返回作品集 →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>前端练习作品集</strong> · 七个 HTML 练习页面整合为一个响应式站点 · HTML + CSS + 原生 JavaScript</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
+  var names = views.map(function (v) { return v.dataset.view; });
+  var backLink = document.getElementById('backHome');
+
+  function currentName() {
+    var h = (location.hash || '').replace(/^#\/?/, '');
+    return names.indexOf(h) > -1 ? h : 'home';
+  }
+
+  function render() {
+    var name = currentName();
+    views.forEach(function (v) {
+      var on = v.dataset.view === name;
+      v.hidden = !on;
+      v.classList.toggle('is-active', on);
+    });
+    document.title = name === 'home'
+      ? '前端练习作品集 · 七个页面合成一个网站'
+      : (document.querySelector('[data-view="' + name + '"] h2') || {}).textContent + ' · 前端练习作品集';
+    backLink.style.visibility = name === 'home' ? 'hidden' : 'visible';
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  window.addEventListener('hashchange', render);
+  render();
+
+  /* 轮播：每 4 秒切换一张，淡入淡出 */
+  var banner = document.getElementById('banner');
+  if (banner) {
+    var slides = Array.prototype.slice.call(banner.querySelectorAll('.slide'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('.carousel-dots i'));
+    var idx = 0;
+    setInterval(function () {
+      idx = (idx + 1) % slides.length;
+      slides.forEach(function (s, i) { s.classList.toggle('on', i === idx); });
+      dots.forEach(function (d, i) { d.classList.toggle('on', i === idx); });
+    }, 4000);
+  }
+
+  /* 表单校验与提交提示 */
+  var form = document.getElementById('ecoForm');
+  var msg = document.getElementById('formMsg');
+
+  function show(kind, text) {
+    msg.className = 'form-msg ' + kind;
+    msg.textContent = text;
+  }
+
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = form.name.value.trim();
+      var email = form.email.value.trim();
+      var phone = form.phone.value.trim();
+      var place = form.location.value;
+      var checked = form.querySelectorAll('input[name="interest"]:checked').length;
+      var text = form.suggestions.value.trim();
+
+      if (name.length < 2) { show('err', '请填写姓名（至少 2 个字）。'); form.name.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { show('err', '请填写正确的邮箱地址。'); form.email.focus(); return; }
+      if (phone && !/^\d{11}$/.test(phone)) { show('err', '手机号需要是 11 位数字。'); form.phone.focus(); return; }
+      if (!place) { show('err', '请选择所在地区。'); form.location.focus(); return; }
+      if (checked === 0) { show('err', '请至少选择一个感兴趣的环保领域。'); return; }
+      if (text.length < 20) { show('err', '建议内容还不够 20 个字，再多写一点吧。'); form.suggestions.focus(); return; }
+
+      show('ok', '提交成功！谢谢 ' + name + '，我们会把你的想法加入环保行动清单。');
+      form.reset();
+    });
+  }
+})();
+</script>
 </body>
 </html>
